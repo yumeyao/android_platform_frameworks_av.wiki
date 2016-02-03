@@ -11,6 +11,18 @@ This wiki page will also serves as a checklist. It is open for editing allowing 
 #### Selectable ####
 - [ ] MP3 with ID3v2
 
+#### ISO-8859-1 ####
+- [ ] MP3 with ID3v2 (2.2, 2.3 or 2.4)
+
+#### UTF-16 with BOM ####
+- [ ] MP3 with ID3v2 (2.2, 2.3 or 2.4)
+
+#### UTF-16BE withOUT BOM ####
+- [ ] MP3 with ID3v2.4
+
+#### UTF-8 ####
+- [ ] MP3 with ID3v2.4
+
 #### Unknown ####
 Feel free to pick one in the list and edit with the info
 
